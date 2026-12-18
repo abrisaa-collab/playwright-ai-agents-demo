@@ -1,0 +1,17 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Logs del MCP de Playwright (exploración de los agentes)
+/.playwright-mcp/
+
+# Configuración local de Claude Code (por usuario)
+.claude/settings.local.json
+
+# macOS
+.DS_Store
