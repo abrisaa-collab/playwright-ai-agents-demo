@@ -13,6 +13,7 @@ test.describe('Login @HU-101', { tag: '@HU-101' }, () => {
     await page.getByPlaceholder('Password').fill('clave_invalida_123');
     await page.getByRole('button', { name: 'Login' }).click();
     await expect(page).toHaveURL('https://www.saucedemo.com/');
+    // falla intencional para demo de CI
     await expect(page.getByText('Epic sadface: Usuario o contraseña incorrectos')).toBeVisible();
   });
 });
